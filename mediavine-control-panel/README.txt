@@ -54,6 +54,11 @@ developers of this plugin.
 
 == Changelog ==
 
+= 2.10.14 =
+
+- FIXED: The Mediavine Video, Playlist and Ad Settings blocks now display correctly in the editor on WordPress 7.0 and later.
+- CHANGED: The plugin uses a single translation name, `mediavine-control-panel`.
+
 = 2.10.13 =
 
 - FIXED: The video and playlist blocks now ask you to sign in when you are logged out or your login has expired, instead of showing "Something went wrong".

@@ -51,7 +51,7 @@ class VideoPlaylist {
 			<div class="mv-playlist-id-placeholder" style="height:0;padding-top:56.25%;position:relative;background:#000;">
 				<div style="position:absolute;top:0;bottom:0;left:0;right:0;display:flex;justify-content:center;align-items:center;">
 					<div style="text-align:center;color:#fff;">
-						<strong style="display:block;font-size:1.1em;">' . __( 'Mediavine Playlist Placeholder', 'mediavine' ) . '</strong>' . __( 'Playlist only displays when ad script wrapper is loaded on page', 'mediavine' ) .
+						<strong style="display:block;font-size:1.1em;">' . __( 'Mediavine Playlist Placeholder', 'mediavine-control-panel' ) . '</strong>' . __( 'Playlist only displays when ad script wrapper is loaded on page', 'mediavine-control-panel' ) .
 					'</div>
 				</div>
 			</div>';

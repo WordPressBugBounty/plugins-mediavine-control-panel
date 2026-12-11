@@ -632,10 +632,10 @@ class AdsTxt {
 
 		// Better failure messages.
 		if ( false === $ad_text ) {
-			return __( 'Cannot connect to Mediavine Ads.txt file.', 'mcp' );
+			return __( 'Cannot connect to Mediavine Ads.txt file.', 'mediavine-control-panel' );
 		}
 		if ( empty( $ad_text ) || strlen( $ad_text ) <= 0 ) {
-			return __( 'Mediavine Ads.txt file empty.', 'mcp' );
+			return __( 'Mediavine Ads.txt file empty.', 'mediavine-control-panel' );
 		}
 
 		// phpcs:disable

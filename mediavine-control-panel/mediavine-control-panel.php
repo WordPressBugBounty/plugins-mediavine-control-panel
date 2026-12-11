@@ -11,12 +11,12 @@
  * Plugin Name: Mediavine Control Panel
  * Plugin URI: https://www.mediavine.com/
  * Description: Manage your ads, analytics and more with our lightweight plugin!
- * Version: 2.10.13
+ * Version: 2.10.14
  * Requires at least: 5.2
  * Requires PHP: 7.3
  * Author: Mediavine
  * Author URI: https://www.mediavine.com
- * Text Domain: mcp
+ * Text Domain: mediavine-control-panel
  * License: GPL2
  */
 

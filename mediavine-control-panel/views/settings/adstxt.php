@@ -98,7 +98,7 @@ $option  = Option::get_instance();
 					value="1"
 					type="checkbox"
 				/>
-				&nbsp;<label for="<?php echo esc_attr( $option->get_key( 'ads_txt_write_forced' ) ); ?>"><?php esc_html_e( 'Force Ads.txt Write Method', 'mediavine' ); ?></label>
+				&nbsp;<label for="<?php echo esc_attr( $option->get_key( 'ads_txt_write_forced' ) ); ?>"><?php esc_html_e( 'Force Ads.txt Write Method', 'mediavine-control-panel' ); ?></label>
 			</div>
 			<div class="description">
 			<p style="color: red;"><strong>Do Not Use this unless instructed by Mediavine Support</strong></p>

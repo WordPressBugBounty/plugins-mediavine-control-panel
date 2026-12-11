@@ -689,7 +689,7 @@ class Upstream {
 	public function add_interval_to_scheduler( $schedule ) {
 		$schedule['quarter_hourly'] = array(
 			'interval' => MINUTE_IN_SECONDS * 15,
-			'display'  => __( 'Every 15 Minutes' ),
+			'display'  => __( 'Every 15 Minutes', 'mediavine-control-panel' ),
 		);
 		return $schedule;
 	}

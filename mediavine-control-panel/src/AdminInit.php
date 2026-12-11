@@ -95,9 +95,15 @@ class AdminInit {
 		}
 
 		// Get correct dependencies based of if we're in Gutenberg or not.
-		$deps = array();
-		if ( function_exists( 'is_gutenberg_page' ) && is_gutenberg_page() ) {
-			$deps = array_merge( $deps, array( 'wp-plugins', 'wp-i18n', 'wp-element' ) );
+		// is_gutenberg_page() only exists when the Gutenberg plugin is installed,
+		// so also ask the current screen.
+		$deps              = array();
+		$screen            = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
+		$is_block_editor   = $screen && method_exists( $screen, 'is_block_editor' ) && $screen->is_block_editor();
+		$is_gutenberg_page = function_exists( 'is_gutenberg_page' ) && is_gutenberg_page();
+		if ( $is_block_editor || $is_gutenberg_page ) {
+			// wp-hooks and wp-block-editor are read when our blocks register.
+			$deps = array_merge( $deps, array( 'wp-plugins', 'wp-i18n', 'wp-element', 'wp-blocks', 'wp-block-editor', 'wp-hooks' ) );
 		}
 
 		// Register script.
@@ -230,12 +236,12 @@ class AdminInit {
 			array(
 				array(
 					'slug'  => 'mediavine-control-panel',
-					'title' => __( 'Mediavine Control Panel', 'mediavine' ),
+					'title' => __( 'Mediavine Control Panel', 'mediavine-control-panel' ),
 					'icon'  => '',
 				),
 				array(
 					'slug'  => 'mediavine-video',
-					'title' => __( 'Mediavine Video', 'mediavine' ),
+					'title' => __( 'Mediavine Video', 'mediavine-control-panel' ),
 					'icon'  => 'video',
 				),
 			)

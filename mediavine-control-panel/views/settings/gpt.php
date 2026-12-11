@@ -29,7 +29,7 @@ if ( isset( $_GET['mcp_hidden_settings'] ) && Upstream::is_launch_mode_enabled()
 				value="1"
 				type="checkbox"
 			/>
-			&nbsp;<label for="<?php echo esc_attr( $option->get_key( 'enable_gpt_snippet' ) ); ?>"><?php esc_html_e( 'Enable GPT Verification Insertion', 'mediavine' ); ?></label>
+			&nbsp;<label for="<?php echo esc_attr( $option->get_key( 'enable_gpt_snippet' ) ); ?>"><?php esc_html_e( 'Enable GPT Verification Insertion', 'mediavine-control-panel' ); ?></label>
 		</div>
 		<div class="description">
 			<p style="color: red;"><strong>Do Not Use this unless instructed by Mediavine Support</strong></p>
