@@ -54,6 +54,12 @@ developers of this plugin.
 
 == Changelog ==
 
+= 2.10.15 =
+
+- FIXED: The Mediavine Video, Playlist and Ad Settings blocks can be added to posts again on sites that use PublishPress Blocks' block permissions.
+- FIXED: The block editor no longer crashes on sites running Mediavine Create with a Trellis-based theme.
+- FIXED: The Add Mediavine Video and Add Mediavine Playlist buttons open their popup again in the Classic Editor on sites running Mediavine Create.
+
 = 2.10.14 =
 
 - FIXED: The Mediavine Video, Playlist and Ad Settings blocks now display correctly in the editor on WordPress 7.0 and later.

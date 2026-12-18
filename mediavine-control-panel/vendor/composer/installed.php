@@ -3,7 +3,7 @@
         'name' => 'mediavine/mediavine-control-panel',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '91e8e29357a04fc96526533ce10a2cc938f54c4b',
+        'reference' => '29e30bcee3c620b63e02293a5812d33de2a685e1',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'mediavine/mediavine-control-panel' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '91e8e29357a04fc96526533ce10a2cc938f54c4b',
+            'reference' => '29e30bcee3c620b63e02293a5812d33de2a685e1',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
